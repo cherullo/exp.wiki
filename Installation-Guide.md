@@ -23,15 +23,18 @@ Notice that TensorFlow2 supports versions from 3.8 to 3.11.
     `pip install tensorflow-directml-plugin`
 1. Install all the package dependencies in requirements.txt: \
 `pip install -r requirements.txt`
+1. Go to the src/ subdirectory and set PYTHONPATH: \
+`cd src/` \
+`export PYTHONPATH=$(pwd)`
 1. Run a sample: \
-`python src/examples/filtering/filter_by_column.py`
+`python examples/filtering/filter_by_column.py`
 
 Explore more [examples](https://github.com/cherullo/exp/tree/develop/src/examples).
 
 ## Using exp on your project
 
 1. Download the exp source files.
-1. Add the src/ directory to your project's PYTHON_PATH.
+1. Add the src/ directory to your project's PYTHONPATH.
 1. Manually install the package dependencies in requirements.txt, noticing that the dependencies:
     1. Have specific version numbers. Be careful not to downgrade any package in your project.
     1. Are grouped by usage, so you can install only what suits your use case.
